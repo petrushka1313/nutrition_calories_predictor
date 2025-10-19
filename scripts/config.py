@@ -7,9 +7,9 @@ class Config:
     DISH_CSV = os.path.join(DATA_PATH, "dish.csv")
     IMAGES_DIR = os.path.join(DATA_PATH, "images")
     
-    # Модели (более легкие для CPU)
-    IMAGE_MODEL_NAME = "tf_efficientnet_b0"  # Хорошо для CPU
-    TEXT_MODEL_NAME = "bert-base-uncased"
+    # 🎯 ВЫБРАННЫЕ МОДЕЛИ
+    IMAGE_MODEL_NAME = "efficientnet_b0"  # 20MB, Apache 2.0
+    TEXT_MODEL_NAME = "huawei-noah/TinyBERT_General_4L_312D"  # 55MB, Apache 2.0
     
     # Параметры модели (увеличим емкость)
     HIDDEN_DIM = 512  # Увеличили для лучшего обучения
@@ -22,9 +22,10 @@ class Config:
     LEARNING_RATE = 2e-4  # Увеличили learning rate
     WEIGHT_DECAY = 1e-5  # Уменьшили регуляризацию
     
-    # Стратегия разморозки (БОЛЕЕ АГРЕССИВНАЯ)
-    TEXT_MODEL_UNFREEZE = "encoder.layer.7|encoder.layer.8|encoder.layer.9|encoder.layer.10|encoder.layer.11|pooler"
-    IMAGE_MODEL_UNFREEZE = "blocks.3|blocks.4|blocks.5|blocks.6|conv_head|bn2|classifier"
+    # Разморозка слоев для TinyBERT (4 слоя)
+    TEXT_MODEL_UNFREEZE = "encoder.layer.1|encoder.layer.2|encoder.layer.3|pooler"
+    # Разморозка для EfficientNet
+    IMAGE_MODEL_UNFREEZE = "blocks.3|blocks.4|blocks.5|blocks.6|conv_head|bn2"
     
     # Разные learning rates (БОЛЕЕ АГРЕССИВНЫЕ)
     TEXT_LR = 5e-5

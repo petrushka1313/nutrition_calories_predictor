@@ -11,9 +11,9 @@ venv/
 
 # Данные и модели
 data/
-models/
+# models/
 cache/
-*.pth
+# *.pth
 *.pkl
 
 # IDE
