@@ -1,0 +1,24 @@
+nutrition_calories_predictor/
+│
+├── data/                          # Структура данных
+│   ├── ingredients.csv
+│   ├── dish.csv
+│   └── images/
+│       ├── dish_0001/
+│       │   └── rgb.png
+│       ├── dish_0002/
+│       │   └── rgb.png
+│       └── ...
+│
+├── scripts/
+│   ├── __init__.py
+│   ├── config.py
+│   ├── dataset.py
+│   ├── model.py
+│   ├── train.py
+│   └── utils.py
+│
+├── models/                        # Сохраненные модели
+├── notebook.ipynb                 # Основной ноутбук
+├── requirements.txt
+└── README.md

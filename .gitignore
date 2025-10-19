@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.vscode/
+
+# Данные и модели
+data/
+models/
+cache/
+*.pth
+*.pkl
+
+# IDE
+.idea/
+.vscode/
+.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Логи
+logs/
+*.log
